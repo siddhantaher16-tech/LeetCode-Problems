@@ -161,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1025-divisor-game) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1137-n-th-tribonacci-number](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1154-day-of-the-year](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1154-day-of-the-year) |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0213-house-robber-ii) |
 | [0392-is-subsequence](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0509-fibonacci-number) |
+| [1025-divisor-game](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1025-divisor-game) |
 | [1137-n-th-tribonacci-number](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1668-maximum-repeating-substring](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1668-maximum-repeating-substring) |
 | [2140-solving-questions-with-brainpower](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2140-solving-questions-with-brainpower) |
@@ -249,4 +251,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0459-repeated-substring-pattern) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1025-divisor-game) |
+## Game Theory
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
