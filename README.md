@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1436-destination-city) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2140-solving-questions-with-brainpower](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2140-solving-questions-with-brainpower) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Hash Table
 |  |
 | ------- |
@@ -93,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1154-day-of-the-year](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1154-day-of-the-year) |
 | [1436-destination-city](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1436-destination-city) |
 | [1668-maximum-repeating-substring](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1668-maximum-repeating-substring) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Database
 |  |
 | ------- |
@@ -196,10 +198,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1137-n-th-tribonacci-number) |
 | [1668-maximum-repeating-substring](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/1668-maximum-repeating-substring) |
 | [2140-solving-questions-with-brainpower](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2140-solving-questions-with-brainpower) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Greedy
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/0011-container-with-most-water) |
+| [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/siddhantaher16-tech/LeetCode-Problems/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 ## Backtracking
 |  |
 | ------- |
